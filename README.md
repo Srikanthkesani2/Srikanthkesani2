@@ -117,17 +117,15 @@ technologies, and transforming ideas into practical software.
 
 ---
 
+
 ## 🐍 Contribution Snake
 
 <div align="center">
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Srikanthkesani2/Srikanthkesani2/output/github-contribution-grid-snake-dark.svg"/>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Srikanthkesani2/Srikanthkesani2/output/github-contribution-grid-snake.svg"/>
-<img alt="Animated contribution snake" src="https://raw.githubusercontent.com/Srikanthkesani2/Srikanthkesani2/output/github-contribution-grid-snake.svg"/>
-</picture>
+<img width="100%" alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/Srikanthkesani2/Srikanthkesani2/output/github-contribution-grid-snake-dark.svg?v=2"/>
 
 </div>
+
 
 ---
 
