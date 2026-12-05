@@ -67,27 +67,26 @@ technologies, and transforming ideas into practical software.
 
 ---
 
+
 ## 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| [🔍 QualityVision](https://github.com/Srikanthkesani2/QualityVision) | AI-powered industrial defect detection |
+| [🧠 Convo RAG](https://github.com/Srikanthkesani2/convo-rag) | Conversational retrieval-augmented generation |
+| [🤖 AI Recruiter](https://github.com/Srikanthkesani2/AI-Recuriter) | AI-powered recruitment application |
+| [🎥 Video Evidence System](https://github.com/Srikanthkesani2/AI-Driven-Video-Evidence-System) | AI-driven video evidence analysis |
 
 <div align="center">
 
-<a href="https://github.com/Srikanthkesani2/QualityVision">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Srikanthkesani2&repo=QualityVision&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/Srikanthkesani2/convo-rag">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Srikanthkesani2&repo=convo-rag&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/Srikanthkesani2/AI-Recuriter">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Srikanthkesani2&repo=AI-Recuriter&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/Srikanthkesani2/AI-Driven-Video-Evidence-System">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Srikanthkesani2&repo=AI-Driven-Video-Evidence-System&theme=tokyonight&hide_border=true"/>
+<a href="https://github.com/Srikanthkesani2?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_Projects-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
+
+---
+
 
 ---
 
