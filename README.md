@@ -1,45 +1,37 @@
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6D28D9,100:06B6D4&height=220&section=header&text=Srikanth%20Kesani&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20AI%20Enthusiast%20%7C%20Problem%20Solver&descAlignY=58"/>
+<img width="100%" alt="Srikanth Kesani" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6D28D9,100:06B6D4&height=230&section=header&text=Srikanth%20Kesani&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20AI%20Enthusiast%20%7C%20Problem%20Solver&descAlignY=58"/>
 
-<a href="https://github.com/Srikanthkesani2">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+AI-Powered+Applications;Full-Stack+Development;Exploring+Machine+Learning;Turning+Ideas+Into+Reality;Always+Learning+Something+New" />
-</a>
+<img alt="Developer introduction" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+AI-Powered+Applications;Exploring+Full-Stack+Engineering;Turning+Ideas+Into+Reality;Build.+Break.+Learn.+Repeat."/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Srikanthkesani2&label=PROFILE+VIEWS&color=6d28d9&style=for-the-badge"/>
-
-<a href="https://github.com/Srikanthkesani2?tab=followers">
-<img src="https://img.shields.io/github/followers/Srikanthkesani2?style=for-the-badge&color=0891b2&label=FOLLOWERS"/>
-</a>
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=Srikanthkesani2&label=PROFILE+VIEWS&color=6d28d9&style=for-the-badge&base=102"/>
+<a href="https://github.com/Srikanthkesani2?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/Srikanthkesani2?style=for-the-badge&color=0891b2&label=FOLLOWERS"/></a>
+<a href="https://kesanisrikanth-aura-cogi-22.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 </div>
 
----
+<img width="100%" alt="" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png"/>
 
 ## ⚡ About Me
 
+<img align="right" width="260" alt="Animated coding illustration" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
 ```yaml
 name: Srikanth Kesani
-role: Software Developer
+focus: AI and software development
 interests:
   - Artificial Intelligence
+  - Full-Stack Engineering
   - Machine Learning
-  - Full-Stack Development
   - Open Source
-  - Software Engineering
-mission: Build technology that solves real-world problems
+mindset: Build. Break. Learn. Repeat.
 ```
 
-I enjoy building intelligent applications, exploring emerging
-technologies, and transforming ideas into practical software.
+I enjoy turning ideas into practical applications, exploring intelligent systems and learning through hands-on development.
 
-- 🔭 Building AI-powered applications
-- 🌱 Exploring modern software architectures
-- 🤝 Interested in open-source collaboration
-- ⚡ Learning by building
+<br clear="all"/>
 
 ---
 
@@ -47,64 +39,48 @@ technologies, and transforming ideas into practical software.
 
 <div align="center">
 
-### Programming Languages
+**Languages**
 
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark"/>
+<img alt="Python, Java, JavaScript, HTML, CSS" src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark"/>
 
-### Frontend & Backend
+**Frontend & Backend**
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,fastapi&theme=dark"/>
+<img alt="React, Node.js, Express, Flask, FastAPI" src="https://skillicons.dev/icons?i=react,nodejs,express,flask,fastapi&theme=dark"/>
 
-### AI, Data & Databases
+**AI & Databases**
 
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,mongodb,mysql,sqlite&theme=dark"/>
+<img alt="TensorFlow, scikit-learn, MongoDB, MySQL, SQLite" src="https://skillicons.dev/icons?i=tensorflow,sklearn,mongodb,mysql,sqlite&theme=dark"/>
 
-### Development Tools
+**Developer Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,linux&theme=dark"/>
+<img alt="Git, GitHub, Docker, VS Code, Postman, Linux" src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,linux&theme=dark"/>
 
 </div>
 
 ---
-
 
 ## 🚀 Featured Projects
 
-| Project | Description |
+| Project | Focus |
 |---|---|
-| [🔍 QualityVision](https://github.com/Srikanthkesani2/QualityVision) | AI-powered industrial defect detection |
-| [🧠 Convo RAG](https://github.com/Srikanthkesani2/convo-rag) | Conversational retrieval-augmented generation |
-| [🤖 AI Recruiter](https://github.com/Srikanthkesani2/AI-Recuriter) | AI-powered recruitment application |
-| [🎥 Video Evidence System](https://github.com/Srikanthkesani2/AI-Driven-Video-Evidence-System) | AI-driven video evidence analysis |
+| [QualityVision](https://github.com/Srikanthkesani2/QualityVision) | AI-powered industrial defect detection |
+| [Convo RAG](https://github.com/Srikanthkesani2/convo-rag) | Conversational retrieval-augmented generation |
+| [AI Recruiter](https://github.com/Srikanthkesani2/AI-Recuriter) | AI-powered recruitment application |
+| [Video Evidence System](https://github.com/Srikanthkesani2/AI-Driven-Video-Evidence-System) | AI-driven video evidence analysis |
 
 <div align="center">
-
-<a href="https://github.com/Srikanthkesani2?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_All_Projects-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+<a href="https://github.com/Srikanthkesani2?tab=repositories"><img alt="Explore all projects" src="https://img.shields.io/badge/Explore_All_Projects-6D28D9?style=for-the-badge&logo=github&logoColor=white"/></a>
 </div>
 
 ---
 
-
----
-
-
-
----
-
-
-
-
-## 🐍 Contribution Snake
+## 🐍 Watch My Contributions Come Alive
 
 <div align="center">
 
-<img width="100%" alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/Srikanthkesani2/Srikanthkesani2/output/github-contribution-grid-snake-dark.svg?v=2"/>
+<img width="100%" alt="Animated contribution snake" src="https://raw.githubusercontent.com/Srikanthkesani2/Srikanthkesani2/output/github-contribution-grid-snake-dark.svg?v=2"/>
 
 </div>
-
 
 ---
 
@@ -112,24 +88,13 @@ technologies, and transforming ideas into practical software.
 
 <div align="center">
 
-<a href="https://github.com/Srikanthkesani2">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/Srikanthkesani2"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://kesanisrikanth-aura-cogi-22.vercel.app/"><img alt="Visit my portfolio" src="https://img.shields.io/badge/Visit_My_Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
-<a href="https://github.com/Srikanthkesani2/myportfolio">
-<img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+<br/><br/>
 
-</div>
+<img alt="Build with curiosity" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=A78BFA&center=true&vCenter=true&width=480&lines=Build+with+curiosity.;Learn+with+purpose.;Create+with+impact."/>
 
----
-
-<div align="center">
-
-### 💭 Developer Mindset
-
-*"Build. Break. Learn. Repeat."*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:6D28D9,100:0D1117&height=120&section=footer"/>
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:6D28D9,100:0D1117&height=120&section=footer"/>
 
 </div>
