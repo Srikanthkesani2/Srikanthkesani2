@@ -90,19 +90,7 @@ technologies, and transforming ideas into practical software.
 
 ---
 
-## 📊 GitHub Analytics
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Srikanthkesani2&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srikanthkesani2&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Srikanthkesani2&theme=tokyonight&hide_border=true"/>
-
-</div>
 
 ---
 
